@@ -1,0 +1,17 @@
+{
+  "name": "envguard",
+  "version": "0.1.0",
+  "description": "Fail CI when environment variables drift from their schema or a secret is committed.",
+  "type": "module",
+  "bin": {
+    "envguard": "./bin/envguard.js"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "envguard": "node --experimental-strip-types src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT"
+}
